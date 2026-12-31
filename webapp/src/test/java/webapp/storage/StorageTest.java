@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
  * User: gkislin
  * Date: 18.04.2014
  */
-public class StorageTest {
+public abstract class StorageTest {
 
     public static final String STORAGE_DIR = new File(System.getProperty("java.io.tmpdir"), "webapp_test_storage").getAbsolutePath();
     static IStorage storage;
