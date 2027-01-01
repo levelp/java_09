@@ -71,7 +71,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.8</version>
+            <version>42.7.15</version>
         </dependency>
 
         <!-- JAXB API и реализация для работы с XML -->
